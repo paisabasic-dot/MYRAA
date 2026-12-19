@@ -1,0 +1,21 @@
+{
+  "model": "model.pmx",
+  "textures": {
+    "texture-0.png": "textures/tex_0.png",
+    "texture-4.png": "textures/tex_1.png",
+    "texture-5.png": "textures/tex_2.png",
+    "texture-7.png": "textures/tex_3.png",
+    "texture-8.png": "textures/tex_4.png",
+    "texture-9.png": "textures/tex_5.png",
+    "texture-10.png": "textures/tex_6.png",
+    "texture-11.png": "textures/tex_7.png",
+    "texture-14.png": "textures/tex_8.png",
+    "texture-15.png": "textures/tex_9.png",
+    "texture-17.png": "textures/tex_10.png",
+    "texture-18.png": "textures/tex_11.png",
+    "texture-19.png": "textures/tex_12.png",
+    "texture-22.png": "textures/tex_13.png",
+    "texture-25.png": "textures/tex_14.png",
+    "texture-26.png": "textures/tex_15.png"
+  }
+}

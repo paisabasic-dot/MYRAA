@@ -1,0 +1,7 @@
+{
+  "model": "model.pmx",
+  "textures": {
+    "texture-0.png": "textures/tex_0.png",
+    "texture-3.png": "textures/tex_1.png"
+  }
+}

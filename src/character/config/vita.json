@@ -1,0 +1,3093 @@
+{
+  "schema": 1,
+  "id": "vita",
+  "displayName": "Vita",
+  "importedAt": "2026-12-16T23:34:07.546Z",
+  "updatedAt": "2026-12-16T23:34:07.546Z",
+  "source": {
+    "kind": "folder",
+    "originalPath": "https://handy.moe/3d/files/vita.vrm",
+    "originalName": "Vita",
+    "sha256": "578ba28c575383564f9209e9dfa9775087f65130792b0488b60e89aed4098484",
+    "companionModels": [],
+    "licenseFile": "LICENSE.txt",
+    "licenseText": "{\n  \"version\": \"\",\n  \"author\": \"VRoidプロジェクト\",\n  \"contactInformation\": \"\",\n  \"reference\": \"\",\n  \"title\": \"ヴィータ\",\n  \"texture\": 27,\n  \"allowedUserName\": \"Everyone\",\n  \"violentUssageName\": \"Allow\",\n  \"sexualUssageName\": \"Allow\",\n  \"commercialUssageName\": \"Allow\",\n  \"otherPermissionUrl\": \"https://hub.vroid.com/license?allowed_to_use_user=everyone&characterization_allowed_user=everyone&corporate_commercial_use=allow&credit=unnecessary&modification=allow&personal_commercial_use=profit&redistribution=allow&sexual_expression=allow&version=1&violent_expression=allow\",\n  \"licenseName\": \"Other\",\n  \"otherLicenseUrl\": \"https://hub.vroid.com/license?allowed_to_use_user=everyone&characterization_allowed_user=everyone&corporate_commercial_use=allow&credit=unnecessary&modification=allow&personal_commercial_use=profit&redistribution=allow&sexual_expression=allow&version=1&violent_expression=allow\"\n}",
+    "restrictions": []
+  },
+  "model": {
+    "format": "pmx",
+    "file": "model.pmx",
+    "textureMap": "textures.json",
+    "modelName": "Vita",
+    "englishName": "Vita",
+    "vertexCount": 19086,
+    "boneCount": 159,
+    "morphCount": 41,
+    "materialCount": 16,
+    "rigidBodyCount": 0,
+    "jointCount": 0,
+    "textures": {
+      "referenced": 16,
+      "staged": 16,
+      "converted": 0,
+      "missing": []
+    }
+  },
+  "facing": 1,
+  "height": 18.651916813850402,
+  "scale": 1.0723,
+  "groundOffset": 0,
+  "skeleton": {
+    "humanoid": {
+      "ROOT": {
+        "bone": "Root",
+        "method": "name"
+      },
+      "HIPS": {
+        "bone": "J_Bip_C_Hips",
+        "method": "name"
+      },
+      "SPINE": {
+        "bone": "J_Bip_C_Spine",
+        "method": "name"
+      },
+      "CHEST": {
+        "bone": "J_Bip_C_Chest",
+        "method": "name"
+      },
+      "UPPER_CHEST": {
+        "bone": "J_Bip_C_UpperChest",
+        "method": "name"
+      },
+      "NECK": {
+        "bone": "J_Bip_C_Neck",
+        "method": "name"
+      },
+      "HEAD": {
+        "bone": "J_Bip_C_Head",
+        "method": "name"
+      },
+      "LEFT_EYE": {
+        "bone": "J_Adj_L_FaceEye",
+        "method": "name"
+      },
+      "RIGHT_EYE": {
+        "bone": "J_Adj_R_FaceEye",
+        "method": "name"
+      },
+      "LEFT_SHOULDER": {
+        "bone": "J_Bip_L_Shoulder",
+        "method": "name"
+      },
+      "LEFT_UPPER_ARM": {
+        "bone": "J_Bip_L_UpperArm",
+        "method": "name"
+      },
+      "LEFT_LOWER_ARM": {
+        "bone": "J_Bip_L_LowerArm",
+        "method": "name"
+      },
+      "LEFT_HAND": {
+        "bone": "J_Bip_L_Hand",
+        "method": "name"
+      },
+      "LEFT_UPPER_LEG": {
+        "bone": "J_Bip_L_UpperLeg",
+        "method": "name"
+      },
+      "LEFT_LOWER_LEG": {
+        "bone": "J_Bip_L_LowerLeg",
+        "method": "name"
+      },
+      "LEFT_FOOT": {
+        "bone": "J_Bip_L_Foot",
+        "method": "name"
+      },
+      "LEFT_TOES": {
+        "bone": "J_Bip_L_ToeBase",
+        "method": "name"
+      },
+      "LEFT_THUMB_METACARPAL": {
+        "bone": "J_Bip_L_Thumb1",
+        "method": "name"
+      },
+      "LEFT_THUMB_PROXIMAL": {
+        "bone": "J_Bip_L_Thumb2",
+        "method": "name"
+      },
+      "LEFT_THUMB_DISTAL": {
+        "bone": "J_Bip_L_Thumb3",
+        "method": "name"
+      },
+      "LEFT_INDEX_PROXIMAL": {
+        "bone": "J_Bip_L_Index1",
+        "method": "name"
+      },
+      "LEFT_INDEX_INTERMEDIATE": {
+        "bone": "J_Bip_L_Index2",
+        "method": "name"
+      },
+      "LEFT_INDEX_DISTAL": {
+        "bone": "J_Bip_L_Index3",
+        "method": "name"
+      },
+      "LEFT_MIDDLE_PROXIMAL": {
+        "bone": "J_Bip_L_Middle1",
+        "method": "name"
+      },
+      "LEFT_MIDDLE_INTERMEDIATE": {
+        "bone": "J_Bip_L_Middle2",
+        "method": "name"
+      },
+      "LEFT_MIDDLE_DISTAL": {
+        "bone": "J_Bip_L_Middle3",
+        "method": "name"
+      },
+      "LEFT_RING_PROXIMAL": {
+        "bone": "J_Bip_L_Ring1",
+        "method": "name"
+      },
+      "LEFT_RING_INTERMEDIATE": {
+        "bone": "J_Bip_L_Ring2",
+        "method": "name"
+      },
+      "LEFT_RING_DISTAL": {
+        "bone": "J_Bip_L_Ring3",
+        "method": "name"
+      },
+      "LEFT_LITTLE_PROXIMAL": {
+        "bone": "J_Bip_L_Little1",
+        "method": "name"
+      },
+      "LEFT_LITTLE_INTERMEDIATE": {
+        "bone": "J_Bip_L_Little2",
+        "method": "name"
+      },
+      "LEFT_LITTLE_DISTAL": {
+        "bone": "J_Bip_L_Little3",
+        "method": "name"
+      },
+      "RIGHT_SHOULDER": {
+        "bone": "J_Bip_R_Shoulder",
+        "method": "name"
+      },
+      "RIGHT_UPPER_ARM": {
+        "bone": "J_Bip_R_UpperArm",
+        "method": "name"
+      },
+      "RIGHT_LOWER_ARM": {
+        "bone": "J_Bip_R_LowerArm",
+        "method": "name"
+      },
+      "RIGHT_HAND": {
+        "bone": "J_Bip_R_Hand",
+        "method": "name"
+      },
+      "RIGHT_UPPER_LEG": {
+        "bone": "J_Bip_R_UpperLeg",
+        "method": "name"
+      },
+      "RIGHT_LOWER_LEG": {
+        "bone": "J_Bip_R_LowerLeg",
+        "method": "name"
+      },
+      "RIGHT_FOOT": {
+        "bone": "J_Bip_R_Foot",
+        "method": "name"
+      },
+      "RIGHT_TOES": {
+        "bone": "J_Bip_R_ToeBase",
+        "method": "name"
+      },
+      "RIGHT_THUMB_METACARPAL": {
+        "bone": "J_Bip_R_Thumb1",
+        "method": "name"
+      },
+      "RIGHT_THUMB_PROXIMAL": {
+        "bone": "J_Bip_R_Thumb2",
+        "method": "name"
+      },
+      "RIGHT_THUMB_DISTAL": {
+        "bone": "J_Bip_R_Thumb3",
+        "method": "name"
+      },
+      "RIGHT_INDEX_PROXIMAL": {
+        "bone": "J_Bip_R_Index1",
+        "method": "name"
+      },
+      "RIGHT_INDEX_INTERMEDIATE": {
+        "bone": "J_Bip_R_Index2",
+        "method": "name"
+      },
+      "RIGHT_INDEX_DISTAL": {
+        "bone": "J_Bip_R_Index3",
+        "method": "name"
+      },
+      "RIGHT_MIDDLE_PROXIMAL": {
+        "bone": "J_Bip_R_Middle1",
+        "method": "name"
+      },
+      "RIGHT_MIDDLE_INTERMEDIATE": {
+        "bone": "J_Bip_R_Middle2",
+        "method": "name"
+      },
+      "RIGHT_MIDDLE_DISTAL": {
+        "bone": "J_Bip_R_Middle3",
+        "method": "name"
+      },
+      "RIGHT_RING_PROXIMAL": {
+        "bone": "J_Bip_R_Ring1",
+        "method": "name"
+      },
+      "RIGHT_RING_INTERMEDIATE": {
+        "bone": "J_Bip_R_Ring2",
+        "method": "name"
+      },
+      "RIGHT_RING_DISTAL": {
+        "bone": "J_Bip_R_Ring3",
+        "method": "name"
+      },
+      "RIGHT_LITTLE_PROXIMAL": {
+        "bone": "J_Bip_R_Little1",
+        "method": "name"
+      },
+      "RIGHT_LITTLE_INTERMEDIATE": {
+        "bone": "J_Bip_R_Little2",
+        "method": "name"
+      },
+      "RIGHT_LITTLE_DISTAL": {
+        "bone": "J_Bip_R_Little3",
+        "method": "name"
+      }
+    },
+    "bones": [
+      {
+        "name": "Root",
+        "englishName": "Root",
+        "parent": null,
+        "category": "control",
+        "slot": "ROOT",
+        "rotatable": true,
+        "translatable": true,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "Global",
+        "englishName": "Global",
+        "parent": "Root",
+        "category": "other",
+        "rotatable": true,
+        "translatable": true,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "Position",
+        "englishName": "Position",
+        "parent": "Global",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_C_Hips",
+        "englishName": "J_Bip_C_Hips",
+        "parent": "Position",
+        "category": "body",
+        "slot": "HIPS",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_SkirtSide1",
+        "englishName": "J_Sec_L_SkirtSide1",
+        "parent": "J_Bip_C_Hips",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_SkirtSide2",
+        "englishName": "J_Sec_L_SkirtSide2",
+        "parent": "J_Sec_L_SkirtSide1",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_SkirtSide2_end",
+        "englishName": "J_Sec_L_SkirtSide2_end",
+        "parent": "J_Sec_L_SkirtSide2",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Sec_R_SkirtSide1",
+        "englishName": "J_Sec_R_SkirtSide1",
+        "parent": "J_Bip_C_Hips",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_SkirtSide2",
+        "englishName": "J_Sec_R_SkirtSide2",
+        "parent": "J_Sec_R_SkirtSide1",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_SkirtSide2_end",
+        "englishName": "J_Sec_R_SkirtSide2_end",
+        "parent": "J_Sec_R_SkirtSide2",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_C_Spine",
+        "englishName": "J_Bip_C_Spine",
+        "parent": "J_Bip_C_Hips",
+        "category": "body",
+        "slot": "SPINE",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_C_Chest",
+        "englishName": "J_Bip_C_Chest",
+        "parent": "J_Bip_C_Spine",
+        "category": "body",
+        "slot": "CHEST",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_C_UpperChest",
+        "englishName": "J_Bip_C_UpperChest",
+        "parent": "J_Bip_C_Chest",
+        "category": "body",
+        "slot": "UPPER_CHEST",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_Bust1",
+        "englishName": "J_Sec_L_Bust1",
+        "parent": "J_Bip_C_UpperChest",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_Bust2",
+        "englishName": "J_Sec_L_Bust2",
+        "parent": "J_Sec_L_Bust1",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_Bust1",
+        "englishName": "J_Sec_R_Bust1",
+        "parent": "J_Bip_C_UpperChest",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_Bust2",
+        "englishName": "J_Sec_R_Bust2",
+        "parent": "J_Sec_R_Bust1",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_C_Neck",
+        "englishName": "J_Bip_C_Neck",
+        "parent": "J_Bip_C_UpperChest",
+        "category": "body",
+        "slot": "NECK",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_C_Head",
+        "englishName": "J_Bip_C_Head",
+        "parent": "J_Bip_C_Neck",
+        "category": "body",
+        "slot": "HEAD",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Adj_L_FaceEyeSet",
+        "englishName": "J_Adj_L_FaceEyeSet",
+        "parent": "J_Bip_C_Head",
+        "category": "face",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Adj_L_FaceEye",
+        "englishName": "leftEye",
+        "parent": "J_Adj_L_FaceEyeSet",
+        "category": "body",
+        "slot": "LEFT_EYE",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Adj_R_FaceEyeSet",
+        "englishName": "J_Adj_R_FaceEyeSet",
+        "parent": "J_Bip_C_Head",
+        "category": "face",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Adj_R_FaceEye",
+        "englishName": "rightEye",
+        "parent": "J_Adj_R_FaceEyeSet",
+        "category": "body",
+        "slot": "RIGHT_EYE",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-245c78de-5156-428a-a204-d0d365e05ba6",
+        "englishName": "HairJoint-245c78de-5156-428a-a204-d0d365e05ba6",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-a29644ee-c783-4f9e-9709-69cbf5371270",
+        "englishName": "HairJoint-a29644ee-c783-4f9e-9709-69cbf5371270",
+        "parent": "HairJoint-245c78de-5156-428a-a204-d0d365e05ba6",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-cc989918-f51f-4688-a895-31d82ba3fb7c",
+        "englishName": "HairJoint-cc989918-f51f-4688-a895-31d82ba3fb7c",
+        "parent": "HairJoint-a29644ee-c783-4f9e-9709-69cbf5371270",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-4e1fbe13-d23e-44fc-bd71-a8b900607724",
+        "englishName": "HairJoint-4e1fbe13-d23e-44fc-bd71-a8b900607724",
+        "parent": "HairJoint-cc989918-f51f-4688-a895-31d82ba3fb7c",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-228d3cb8-acdc-423e-ba0b-348633783c8d",
+        "englishName": "HairJoint-228d3cb8-acdc-423e-ba0b-348633783c8d",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-100bed44-0071-437c-be36-abdb58278ef4",
+        "englishName": "HairJoint-100bed44-0071-437c-be36-abdb58278ef4",
+        "parent": "HairJoint-228d3cb8-acdc-423e-ba0b-348633783c8d",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-b245d2ac-f22a-43f2-81b5-4331190030f9",
+        "englishName": "HairJoint-b245d2ac-f22a-43f2-81b5-4331190030f9",
+        "parent": "HairJoint-100bed44-0071-437c-be36-abdb58278ef4",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-222813cf-ea26-4f48-a337-9211c9ecb861",
+        "englishName": "HairJoint-222813cf-ea26-4f48-a337-9211c9ecb861",
+        "parent": "HairJoint-b245d2ac-f22a-43f2-81b5-4331190030f9",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-92f42ad7-3cfb-4a57-92ce-fb7949e9fd63",
+        "englishName": "HairJoint-92f42ad7-3cfb-4a57-92ce-fb7949e9fd63",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-a210d3c5-0b6f-4168-bbd1-74d91903d470",
+        "englishName": "HairJoint-a210d3c5-0b6f-4168-bbd1-74d91903d470",
+        "parent": "HairJoint-92f42ad7-3cfb-4a57-92ce-fb7949e9fd63",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-bbbbeaec-2e88-4187-a45f-82397e478b9b",
+        "englishName": "HairJoint-bbbbeaec-2e88-4187-a45f-82397e478b9b",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-bdfa16d5-3726-41da-8424-acdf58cc4fb3",
+        "englishName": "HairJoint-bdfa16d5-3726-41da-8424-acdf58cc4fb3",
+        "parent": "HairJoint-bbbbeaec-2e88-4187-a45f-82397e478b9b",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-97f1861b-4225-48a8-82a7-83298efe6d1d",
+        "englishName": "HairJoint-97f1861b-4225-48a8-82a7-83298efe6d1d",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-590316aa-6660-4d9e-a098-ec9a12516c6a",
+        "englishName": "HairJoint-590316aa-6660-4d9e-a098-ec9a12516c6a",
+        "parent": "HairJoint-97f1861b-4225-48a8-82a7-83298efe6d1d",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-ac2f64d6-e7c6-4628-9d48-7471317069c7",
+        "englishName": "HairJoint-ac2f64d6-e7c6-4628-9d48-7471317069c7",
+        "parent": "HairJoint-590316aa-6660-4d9e-a098-ec9a12516c6a",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-624404ef-6900-4636-a7e8-8f21a085e1a1",
+        "englishName": "HairJoint-624404ef-6900-4636-a7e8-8f21a085e1a1",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-451c1c8e-679d-4e14-a7c3-af0233d6b161",
+        "englishName": "HairJoint-451c1c8e-679d-4e14-a7c3-af0233d6b161",
+        "parent": "HairJoint-624404ef-6900-4636-a7e8-8f21a085e1a1",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-6321c55f-f5c2-4e8b-b556-774a1f8d2bd9",
+        "englishName": "HairJoint-6321c55f-f5c2-4e8b-b556-774a1f8d2bd9",
+        "parent": "HairJoint-451c1c8e-679d-4e14-a7c3-af0233d6b161",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-f42abeae-8c90-4c62-acb0-f421b9ff20ae",
+        "englishName": "HairJoint-f42abeae-8c90-4c62-acb0-f421b9ff20ae",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-b4db1b17-d9d2-402f-bbdf-50e89165cdb8",
+        "englishName": "HairJoint-b4db1b17-d9d2-402f-bbdf-50e89165cdb8",
+        "parent": "HairJoint-f42abeae-8c90-4c62-acb0-f421b9ff20ae",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-4308202c-fb5a-4cd4-b888-88df8484cbfd",
+        "englishName": "HairJoint-4308202c-fb5a-4cd4-b888-88df8484cbfd",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-d0c48a80-3564-4ac3-b0d9-1140cfd89194",
+        "englishName": "HairJoint-d0c48a80-3564-4ac3-b0d9-1140cfd89194",
+        "parent": "HairJoint-4308202c-fb5a-4cd4-b888-88df8484cbfd",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-f5673e45-468b-4385-9e7f-884dd40a42d9",
+        "englishName": "HairJoint-f5673e45-468b-4385-9e7f-884dd40a42d9",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-d487b367-682b-4f3a-8db7-a0d018f244ab",
+        "englishName": "HairJoint-d487b367-682b-4f3a-8db7-a0d018f244ab",
+        "parent": "HairJoint-f5673e45-468b-4385-9e7f-884dd40a42d9",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-da4dea69-48ae-454c-ba2e-bc7dfe9644ee",
+        "englishName": "HairJoint-da4dea69-48ae-454c-ba2e-bc7dfe9644ee",
+        "parent": "HairJoint-d487b367-682b-4f3a-8db7-a0d018f244ab",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-580089ab-1666-4f2b-bf07-6e1ccc3fbf97",
+        "englishName": "HairJoint-580089ab-1666-4f2b-bf07-6e1ccc3fbf97",
+        "parent": "HairJoint-da4dea69-48ae-454c-ba2e-bc7dfe9644ee",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-b2ad7ba8-6449-4705-8265-acf10ff1e0b6",
+        "englishName": "HairJoint-b2ad7ba8-6449-4705-8265-acf10ff1e0b6",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-9afbe9a6-9679-4e3e-93eb-7fbac488fb0b",
+        "englishName": "HairJoint-9afbe9a6-9679-4e3e-93eb-7fbac488fb0b",
+        "parent": "HairJoint-b2ad7ba8-6449-4705-8265-acf10ff1e0b6",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-917884bc-08c5-497a-9810-394d8cc0c586",
+        "englishName": "HairJoint-917884bc-08c5-497a-9810-394d8cc0c586",
+        "parent": "HairJoint-9afbe9a6-9679-4e3e-93eb-7fbac488fb0b",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-c69a169d-3e0c-4dd7-94a4-e1d205a8bfd1",
+        "englishName": "HairJoint-c69a169d-3e0c-4dd7-94a4-e1d205a8bfd1",
+        "parent": "HairJoint-917884bc-08c5-497a-9810-394d8cc0c586",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-84128ad6-f9ff-4606-a254-0ae6a42fa328",
+        "englishName": "HairJoint-84128ad6-f9ff-4606-a254-0ae6a42fa328",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-ce79bc1a-a9ea-4c1a-a6f9-423e81deedf3",
+        "englishName": "HairJoint-ce79bc1a-a9ea-4c1a-a6f9-423e81deedf3",
+        "parent": "HairJoint-84128ad6-f9ff-4606-a254-0ae6a42fa328",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-d32f57a3-131b-424d-a952-d620b99f4c2e",
+        "englishName": "HairJoint-d32f57a3-131b-424d-a952-d620b99f4c2e",
+        "parent": "HairJoint-ce79bc1a-a9ea-4c1a-a6f9-423e81deedf3",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-a908a04d-03a7-40ec-87df-0f2ca63ec001",
+        "englishName": "HairJoint-a908a04d-03a7-40ec-87df-0f2ca63ec001",
+        "parent": "HairJoint-d32f57a3-131b-424d-a952-d620b99f4c2e",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-e4b0b4c5-3f6a-478d-adca-d4d03d2deecc",
+        "englishName": "HairJoint-e4b0b4c5-3f6a-478d-adca-d4d03d2deecc",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-ff1da007-aff2-487a-a076-ab49f4cbe13f",
+        "englishName": "HairJoint-ff1da007-aff2-487a-a076-ab49f4cbe13f",
+        "parent": "HairJoint-e4b0b4c5-3f6a-478d-adca-d4d03d2deecc",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-a971fbe9-7c02-4476-a0ec-7680aa4d0a33",
+        "englishName": "HairJoint-a971fbe9-7c02-4476-a0ec-7680aa4d0a33",
+        "parent": "HairJoint-ff1da007-aff2-487a-a076-ab49f4cbe13f",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-0cd87787-567b-48bd-bbb9-5ec87af5ca0c",
+        "englishName": "HairJoint-0cd87787-567b-48bd-bbb9-5ec87af5ca0c",
+        "parent": "HairJoint-a971fbe9-7c02-4476-a0ec-7680aa4d0a33",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-c2c155fc-f638-43ac-bd5d-c8bcfcdb5bfe",
+        "englishName": "HairJoint-c2c155fc-f638-43ac-bd5d-c8bcfcdb5bfe",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-cd29f972-776f-4841-9dda-98c980b83692",
+        "englishName": "HairJoint-cd29f972-776f-4841-9dda-98c980b83692",
+        "parent": "HairJoint-c2c155fc-f638-43ac-bd5d-c8bcfcdb5bfe",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-bcd4d0d2-5d6c-439a-8ad4-69ccf94473b7",
+        "englishName": "HairJoint-bcd4d0d2-5d6c-439a-8ad4-69ccf94473b7",
+        "parent": "HairJoint-cd29f972-776f-4841-9dda-98c980b83692",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-45e1142c-25f8-47f7-b70e-0b96fdb587eb",
+        "englishName": "HairJoint-45e1142c-25f8-47f7-b70e-0b96fdb587eb",
+        "parent": "HairJoint-bcd4d0d2-5d6c-439a-8ad4-69ccf94473b7",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-a9ff6aaa-bb4d-492a-9e81-3c1ebc305fca",
+        "englishName": "HairJoint-a9ff6aaa-bb4d-492a-9e81-3c1ebc305fca",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-cf45c901-867c-415d-97d6-f56902baa811",
+        "englishName": "HairJoint-cf45c901-867c-415d-97d6-f56902baa811",
+        "parent": "HairJoint-a9ff6aaa-bb4d-492a-9e81-3c1ebc305fca",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-c771785e-d4a4-4135-9ea6-863e36f4444a",
+        "englishName": "HairJoint-c771785e-d4a4-4135-9ea6-863e36f4444a",
+        "parent": "HairJoint-cf45c901-867c-415d-97d6-f56902baa811",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-d0575fc7-ba60-45be-86f0-b7b4b96ad2c0",
+        "englishName": "HairJoint-d0575fc7-ba60-45be-86f0-b7b4b96ad2c0",
+        "parent": "HairJoint-c771785e-d4a4-4135-9ea6-863e36f4444a",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "HairJoint-e1cb9281-c290-4f72-8e0f-833f3b3a9b5c",
+        "englishName": "HairJoint-e1cb9281-c290-4f72-8e0f-833f3b3a9b5c",
+        "parent": "J_Bip_C_Head",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-2e967519-8070-4a03-8818-5a50fe8746a1",
+        "englishName": "HairJoint-2e967519-8070-4a03-8818-5a50fe8746a1",
+        "parent": "HairJoint-e1cb9281-c290-4f72-8e0f-833f3b3a9b5c",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-874ec9f8-4eb7-4589-91aa-ee4f1c846494",
+        "englishName": "HairJoint-874ec9f8-4eb7-4589-91aa-ee4f1c846494",
+        "parent": "HairJoint-2e967519-8070-4a03-8818-5a50fe8746a1",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "HairJoint-7772c92a-cfde-4038-bbe6-42a1ce075296",
+        "englishName": "HairJoint-7772c92a-cfde-4038-bbe6-42a1ce075296",
+        "parent": "HairJoint-874ec9f8-4eb7-4589-91aa-ee4f1c846494",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_L_Shoulder",
+        "englishName": "J_Bip_L_Shoulder",
+        "parent": "J_Bip_C_UpperChest",
+        "category": "body",
+        "slot": "LEFT_SHOULDER",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_UpperArm",
+        "englishName": "J_Bip_L_UpperArm",
+        "parent": "J_Bip_L_Shoulder",
+        "category": "body",
+        "slot": "LEFT_UPPER_ARM",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_UpperArm",
+        "englishName": "J_Sec_L_UpperArm",
+        "parent": "J_Bip_L_UpperArm",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_LowerArm",
+        "englishName": "J_Bip_L_LowerArm",
+        "parent": "J_Bip_L_UpperArm",
+        "category": "body",
+        "slot": "LEFT_LOWER_ARM",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_LowerArm",
+        "englishName": "J_Sec_L_LowerArm",
+        "parent": "J_Bip_L_LowerArm",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_LowerSleeve",
+        "englishName": "J_Sec_L_LowerSleeve",
+        "parent": "J_Bip_L_LowerArm",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_LowerSleeve_end",
+        "englishName": "J_Sec_L_LowerSleeve_end",
+        "parent": "J_Sec_L_LowerSleeve",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_L_Hand",
+        "englishName": "J_Bip_L_Hand",
+        "parent": "J_Bip_L_LowerArm",
+        "category": "body",
+        "slot": "LEFT_HAND",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Index1",
+        "englishName": "J_Bip_L_Index1",
+        "parent": "J_Bip_L_Hand",
+        "category": "finger",
+        "slot": "LEFT_INDEX_PROXIMAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Index2",
+        "englishName": "J_Bip_L_Index2",
+        "parent": "J_Bip_L_Index1",
+        "category": "finger",
+        "slot": "LEFT_INDEX_INTERMEDIATE",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Index3",
+        "englishName": "J_Bip_L_Index3",
+        "parent": "J_Bip_L_Index2",
+        "category": "finger",
+        "slot": "LEFT_INDEX_DISTAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Index3_end",
+        "englishName": "J_Bip_L_Index3_end",
+        "parent": "J_Bip_L_Index3",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_L_Little1",
+        "englishName": "J_Bip_L_Little1",
+        "parent": "J_Bip_L_Hand",
+        "category": "finger",
+        "slot": "LEFT_LITTLE_PROXIMAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Little2",
+        "englishName": "J_Bip_L_Little2",
+        "parent": "J_Bip_L_Little1",
+        "category": "finger",
+        "slot": "LEFT_LITTLE_INTERMEDIATE",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Little3",
+        "englishName": "J_Bip_L_Little3",
+        "parent": "J_Bip_L_Little2",
+        "category": "finger",
+        "slot": "LEFT_LITTLE_DISTAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Little3_end",
+        "englishName": "J_Bip_L_Little3_end",
+        "parent": "J_Bip_L_Little3",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_L_Middle1",
+        "englishName": "J_Bip_L_Middle1",
+        "parent": "J_Bip_L_Hand",
+        "category": "finger",
+        "slot": "LEFT_MIDDLE_PROXIMAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Middle2",
+        "englishName": "J_Bip_L_Middle2",
+        "parent": "J_Bip_L_Middle1",
+        "category": "finger",
+        "slot": "LEFT_MIDDLE_INTERMEDIATE",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Middle3",
+        "englishName": "J_Bip_L_Middle3",
+        "parent": "J_Bip_L_Middle2",
+        "category": "finger",
+        "slot": "LEFT_MIDDLE_DISTAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Middle3_end",
+        "englishName": "J_Bip_L_Middle3_end",
+        "parent": "J_Bip_L_Middle3",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_L_Ring1",
+        "englishName": "J_Bip_L_Ring1",
+        "parent": "J_Bip_L_Hand",
+        "category": "finger",
+        "slot": "LEFT_RING_PROXIMAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Ring2",
+        "englishName": "J_Bip_L_Ring2",
+        "parent": "J_Bip_L_Ring1",
+        "category": "finger",
+        "slot": "LEFT_RING_INTERMEDIATE",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Ring3",
+        "englishName": "J_Bip_L_Ring3",
+        "parent": "J_Bip_L_Ring2",
+        "category": "finger",
+        "slot": "LEFT_RING_DISTAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Ring3_end",
+        "englishName": "J_Bip_L_Ring3_end",
+        "parent": "J_Bip_L_Ring3",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_L_Thumb1",
+        "englishName": "J_Bip_L_Thumb1",
+        "parent": "J_Bip_L_Hand",
+        "category": "finger",
+        "slot": "LEFT_THUMB_METACARPAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Thumb2",
+        "englishName": "J_Bip_L_Thumb2",
+        "parent": "J_Bip_L_Thumb1",
+        "category": "finger",
+        "slot": "LEFT_THUMB_PROXIMAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Thumb3",
+        "englishName": "J_Bip_L_Thumb3",
+        "parent": "J_Bip_L_Thumb2",
+        "category": "finger",
+        "slot": "LEFT_THUMB_DISTAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Thumb3_end",
+        "englishName": "J_Bip_L_Thumb3_end",
+        "parent": "J_Bip_L_Thumb3",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Sec_L_TipSleeve",
+        "englishName": "J_Sec_L_TipSleeve",
+        "parent": "J_Bip_L_Hand",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_TipSleeve_end",
+        "englishName": "J_Sec_L_TipSleeve_end",
+        "parent": "J_Sec_L_TipSleeve",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_R_Shoulder",
+        "englishName": "J_Bip_R_Shoulder",
+        "parent": "J_Bip_C_UpperChest",
+        "category": "body",
+        "slot": "RIGHT_SHOULDER",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_UpperArm",
+        "englishName": "J_Bip_R_UpperArm",
+        "parent": "J_Bip_R_Shoulder",
+        "category": "body",
+        "slot": "RIGHT_UPPER_ARM",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_UpperArm",
+        "englishName": "J_Sec_R_UpperArm",
+        "parent": "J_Bip_R_UpperArm",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_LowerArm",
+        "englishName": "J_Bip_R_LowerArm",
+        "parent": "J_Bip_R_UpperArm",
+        "category": "body",
+        "slot": "RIGHT_LOWER_ARM",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_LowerArm",
+        "englishName": "J_Sec_R_LowerArm",
+        "parent": "J_Bip_R_LowerArm",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_LowerSleeve",
+        "englishName": "J_Sec_R_LowerSleeve",
+        "parent": "J_Bip_R_LowerArm",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_LowerSleeve_end",
+        "englishName": "J_Sec_R_LowerSleeve_end",
+        "parent": "J_Sec_R_LowerSleeve",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_R_Hand",
+        "englishName": "J_Bip_R_Hand",
+        "parent": "J_Bip_R_LowerArm",
+        "category": "body",
+        "slot": "RIGHT_HAND",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Index1",
+        "englishName": "J_Bip_R_Index1",
+        "parent": "J_Bip_R_Hand",
+        "category": "finger",
+        "slot": "RIGHT_INDEX_PROXIMAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Index2",
+        "englishName": "J_Bip_R_Index2",
+        "parent": "J_Bip_R_Index1",
+        "category": "finger",
+        "slot": "RIGHT_INDEX_INTERMEDIATE",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Index3",
+        "englishName": "J_Bip_R_Index3",
+        "parent": "J_Bip_R_Index2",
+        "category": "finger",
+        "slot": "RIGHT_INDEX_DISTAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Index3_end",
+        "englishName": "J_Bip_R_Index3_end",
+        "parent": "J_Bip_R_Index3",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_R_Little1",
+        "englishName": "J_Bip_R_Little1",
+        "parent": "J_Bip_R_Hand",
+        "category": "finger",
+        "slot": "RIGHT_LITTLE_PROXIMAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Little2",
+        "englishName": "J_Bip_R_Little2",
+        "parent": "J_Bip_R_Little1",
+        "category": "finger",
+        "slot": "RIGHT_LITTLE_INTERMEDIATE",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Little3",
+        "englishName": "J_Bip_R_Little3",
+        "parent": "J_Bip_R_Little2",
+        "category": "finger",
+        "slot": "RIGHT_LITTLE_DISTAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Little3_end",
+        "englishName": "J_Bip_R_Little3_end",
+        "parent": "J_Bip_R_Little3",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_R_Middle1",
+        "englishName": "J_Bip_R_Middle1",
+        "parent": "J_Bip_R_Hand",
+        "category": "finger",
+        "slot": "RIGHT_MIDDLE_PROXIMAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Middle2",
+        "englishName": "J_Bip_R_Middle2",
+        "parent": "J_Bip_R_Middle1",
+        "category": "finger",
+        "slot": "RIGHT_MIDDLE_INTERMEDIATE",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Middle3",
+        "englishName": "J_Bip_R_Middle3",
+        "parent": "J_Bip_R_Middle2",
+        "category": "finger",
+        "slot": "RIGHT_MIDDLE_DISTAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Middle3_end",
+        "englishName": "J_Bip_R_Middle3_end",
+        "parent": "J_Bip_R_Middle3",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_R_Ring1",
+        "englishName": "J_Bip_R_Ring1",
+        "parent": "J_Bip_R_Hand",
+        "category": "finger",
+        "slot": "RIGHT_RING_PROXIMAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Ring2",
+        "englishName": "J_Bip_R_Ring2",
+        "parent": "J_Bip_R_Ring1",
+        "category": "finger",
+        "slot": "RIGHT_RING_INTERMEDIATE",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Ring3",
+        "englishName": "J_Bip_R_Ring3",
+        "parent": "J_Bip_R_Ring2",
+        "category": "finger",
+        "slot": "RIGHT_RING_DISTAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Ring3_end",
+        "englishName": "J_Bip_R_Ring3_end",
+        "parent": "J_Bip_R_Ring3",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_R_Thumb1",
+        "englishName": "J_Bip_R_Thumb1",
+        "parent": "J_Bip_R_Hand",
+        "category": "finger",
+        "slot": "RIGHT_THUMB_METACARPAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Thumb2",
+        "englishName": "J_Bip_R_Thumb2",
+        "parent": "J_Bip_R_Thumb1",
+        "category": "finger",
+        "slot": "RIGHT_THUMB_PROXIMAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Thumb3",
+        "englishName": "J_Bip_R_Thumb3",
+        "parent": "J_Bip_R_Thumb2",
+        "category": "finger",
+        "slot": "RIGHT_THUMB_DISTAL",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Thumb3_end",
+        "englishName": "J_Bip_R_Thumb3_end",
+        "parent": "J_Bip_R_Thumb3",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Sec_R_TipSleeve",
+        "englishName": "J_Sec_R_TipSleeve",
+        "parent": "J_Bip_R_Hand",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_TipSleeve_end",
+        "englishName": "J_Sec_R_TipSleeve_end",
+        "parent": "J_Sec_R_TipSleeve",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_L_UpperLeg",
+        "englishName": "J_Bip_L_UpperLeg",
+        "parent": "J_Bip_C_Hips",
+        "category": "body",
+        "slot": "LEFT_UPPER_LEG",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_UpperLeg",
+        "englishName": "J_Sec_L_UpperLeg",
+        "parent": "J_Bip_L_UpperLeg",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_SkirtBack1",
+        "englishName": "J_Sec_L_SkirtBack1",
+        "parent": "J_Bip_L_UpperLeg",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_SkirtBack2",
+        "englishName": "J_Sec_L_SkirtBack2",
+        "parent": "J_Sec_L_SkirtBack1",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_SkirtBack2_end",
+        "englishName": "J_Sec_L_SkirtBack2_end",
+        "parent": "J_Sec_L_SkirtBack2",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Sec_L_SkirtFront1",
+        "englishName": "J_Sec_L_SkirtFront1",
+        "parent": "J_Bip_L_UpperLeg",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_SkirtFront2",
+        "englishName": "J_Sec_L_SkirtFront2",
+        "parent": "J_Sec_L_SkirtFront1",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_SkirtFront2_end",
+        "englishName": "J_Sec_L_SkirtFront2_end",
+        "parent": "J_Sec_L_SkirtFront2",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_L_LowerLeg",
+        "englishName": "J_Bip_L_LowerLeg",
+        "parent": "J_Bip_L_UpperLeg",
+        "category": "body",
+        "slot": "LEFT_LOWER_LEG",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_L_LowerLeg",
+        "englishName": "J_Sec_L_LowerLeg",
+        "parent": "J_Bip_L_LowerLeg",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_Foot",
+        "englishName": "J_Bip_L_Foot",
+        "parent": "J_Bip_L_LowerLeg",
+        "category": "body",
+        "slot": "LEFT_FOOT",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_ToeBase",
+        "englishName": "J_Bip_L_ToeBase",
+        "parent": "J_Bip_L_Foot",
+        "category": "body",
+        "slot": "LEFT_TOES",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_L_ToeBase_end",
+        "englishName": "J_Bip_L_ToeBase_end",
+        "parent": "J_Bip_L_ToeBase",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_R_UpperLeg",
+        "englishName": "J_Bip_R_UpperLeg",
+        "parent": "J_Bip_C_Hips",
+        "category": "body",
+        "slot": "RIGHT_UPPER_LEG",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_UpperLeg",
+        "englishName": "J_Sec_R_UpperLeg",
+        "parent": "J_Bip_R_UpperLeg",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_SkirtBack1",
+        "englishName": "J_Sec_R_SkirtBack1",
+        "parent": "J_Bip_R_UpperLeg",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_SkirtBack2",
+        "englishName": "J_Sec_R_SkirtBack2",
+        "parent": "J_Sec_R_SkirtBack1",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_SkirtBack2_end",
+        "englishName": "J_Sec_R_SkirtBack2_end",
+        "parent": "J_Sec_R_SkirtBack2",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Sec_R_SkirtFront1",
+        "englishName": "J_Sec_R_SkirtFront1",
+        "parent": "J_Bip_R_UpperLeg",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_SkirtFront2",
+        "englishName": "J_Sec_R_SkirtFront2",
+        "parent": "J_Sec_R_SkirtFront1",
+        "category": "secondary",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "physics",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_SkirtFront2_end",
+        "englishName": "J_Sec_R_SkirtFront2_end",
+        "parent": "J_Sec_R_SkirtFront2",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      },
+      {
+        "name": "J_Bip_R_LowerLeg",
+        "englishName": "J_Bip_R_LowerLeg",
+        "parent": "J_Bip_R_UpperLeg",
+        "category": "body",
+        "slot": "RIGHT_LOWER_LEG",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Sec_R_LowerLeg",
+        "englishName": "J_Sec_R_LowerLeg",
+        "parent": "J_Bip_R_LowerLeg",
+        "category": "other",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_Foot",
+        "englishName": "J_Bip_R_Foot",
+        "parent": "J_Bip_R_LowerLeg",
+        "category": "body",
+        "slot": "RIGHT_FOOT",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_ToeBase",
+        "englishName": "J_Bip_R_ToeBase",
+        "parent": "J_Bip_R_Foot",
+        "category": "body",
+        "slot": "RIGHT_TOES",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": true
+      },
+      {
+        "name": "J_Bip_R_ToeBase_end",
+        "englishName": "J_Bip_R_ToeBase_end",
+        "parent": "J_Bip_R_ToeBase",
+        "category": "helper",
+        "rotatable": true,
+        "translatable": false,
+        "drivenBy": "animation",
+        "deforms": false
+      }
+    ],
+    "notes": []
+  },
+  "morphs": {
+    "map": {
+      "blink": "Fcl_EYE_Close",
+      "blinkL": "Fcl_EYE_Close_L",
+      "blinkR": "Fcl_EYE_Close_R",
+      "smileEyes": "Fcl_EYE_Joy",
+      "eyesWideL": "Fcl_EYE_Surprised",
+      "eyesWideR": "Fcl_EYE_Surprised",
+      "eyesAngry": "Fcl_EYE_Angry",
+      "eyesSad": "Fcl_EYE_Sorrow",
+      "visemeA": "Fcl_MTH_A",
+      "visemeI": "Fcl_MTH_I",
+      "visemeU": "Fcl_MTH_U",
+      "visemeE": "Fcl_MTH_E",
+      "visemeO": "Fcl_MTH_O",
+      "mouthSmile": "Fcl_MTH_Joy",
+      "browAngry": "Fcl_BRW_Angry",
+      "browSerious": "Fcl_BRW_Fun",
+      "browSad": "Fcl_BRW_Sorrow"
+    },
+    "available": [
+      {
+        "name": "Fcl_ALL_Angry",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_ALL_Fun",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_ALL_Joy",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_ALL_Sorrow",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_ALL_Surprised",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_BRW_Angry",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_BRW_Fun",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_BRW_Joy",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_BRW_Sorrow",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_BRW_Surprised",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_EYE_Natural",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_EYE_Angry",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_EYE_Close",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_EYE_Close_R",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_EYE_Close_L",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_EYE_Joy",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_EYE_Joy_R",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_EYE_Joy_L",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_EYE_Sorrow",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_EYE_Surprised",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_EYE_Extra",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_Up",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_Down",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_Angry",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_Neutral",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_Fun",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_Joy",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_Sorrow",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_Surprised",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_A",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_I",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_U",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_E",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_MTH_O",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_HA_Fung1",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_HA_Fung1_Low",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_HA_Fung1_Up",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_HA_Fung2",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_HA_Fung2_Low",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "Fcl_HA_Fung2_Up",
+        "type": "vertex",
+        "panel": 4
+      },
+      {
+        "name": "EyeExtra.M_F00_000_00_EyeExtra_On",
+        "type": "vertex",
+        "panel": 4
+      }
+    ]
+  },
+  "materials": {
+    "roles": {
+      "mouth": [
+        "F00_000_00_FaceMouth_00_FACE"
+      ],
+      "eyeWhite": [
+        "F00_000_00_EyeWhite_00_EYE"
+      ],
+      "lash": [
+        "F00_000_00_FaceEyeline_00_FACE",
+        "F00_000_00_FaceEyelash_00_FACE"
+      ],
+      "brow": [
+        "F00_000_00_FaceBrow_00_FACE"
+      ],
+      "iris": [
+        "F00_000_00_EyeIris_00_EYE"
+      ],
+      "catchlight": [
+        "F00_000_00_EyeHighlight_00_EYE"
+      ],
+      "face": [
+        "F00_000_00_Face_00_SKIN"
+      ],
+      "cloth": [
+        "F00_000_00_EyeExtra_01_EYE",
+        "F00_002_01_Onepice_01_CLOTH",
+        "F00_002_01_Shoes_01_CLOTH"
+      ],
+      "skin": [
+        "F00_002_02_Body_00_SKIN"
+      ],
+      "hair": [
+        "F00_000_HairBack_00_HAIR",
+        "F00_000_Hair_00_HAIR_01",
+        "F00_000_Hair_00_HAIR_02",
+        "F00_000_Hair_00_HAIR_03"
+      ]
+    }
+  },
+  "physics": {
+    "chains": [
+      {
+        "id": "hair:hairjoint-228d3cb8-acdc-423e-ba0b",
+        "label": "HairJoint-228d3cb8-acdc-423e-ba0b-348633",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-228d3cb8-acdc-423e-ba0b-348633783c8d",
+          "HairJoint-100bed44-0071-437c-be36-abdb58278ef4",
+          "HairJoint-b245d2ac-f22a-43f2-81b5-4331190030f9",
+          "HairJoint-222813cf-ea26-4f48-a337-9211c9ecb861"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-245c78de-5156-428a-a204-d0d",
+        "label": "HairJoint-245c78de-5156-428a-a204-d0d365",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-245c78de-5156-428a-a204-d0d365e05ba6",
+          "HairJoint-a29644ee-c783-4f9e-9709-69cbf5371270",
+          "HairJoint-cc989918-f51f-4688-a895-31d82ba3fb7c",
+          "HairJoint-4e1fbe13-d23e-44fc-bd71-a8b900607724"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-4308202c-fb5a-4cd4-b888-88df",
+        "label": "HairJoint-4308202c-fb5a-4cd4-b888-88df84",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-4308202c-fb5a-4cd4-b888-88df8484cbfd",
+          "HairJoint-d0c48a80-3564-4ac3-b0d9-1140cfd89194"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-624404ef-6900-4636-a7e8-8f21a",
+        "label": "HairJoint-624404ef-6900-4636-a7e8-8f21a0",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-624404ef-6900-4636-a7e8-8f21a085e1a1",
+          "HairJoint-451c1c8e-679d-4e14-a7c3-af0233d6b161",
+          "HairJoint-6321c55f-f5c2-4e8b-b556-774a1f8d2bd9"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-84128ad6-f9ff-4606-a254-0ae6a",
+        "label": "HairJoint-84128ad6-f9ff-4606-a254-0ae6a4",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-84128ad6-f9ff-4606-a254-0ae6a42fa328",
+          "HairJoint-ce79bc1a-a9ea-4c1a-a6f9-423e81deedf3",
+          "HairJoint-d32f57a3-131b-424d-a952-d620b99f4c2e",
+          "HairJoint-a908a04d-03a7-40ec-87df-0f2ca63ec001"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-92f42ad7-3cfb-4a57-92ce-fb",
+        "label": "HairJoint-92f42ad7-3cfb-4a57-92ce-fb7949",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-92f42ad7-3cfb-4a57-92ce-fb7949e9fd63",
+          "HairJoint-a210d3c5-0b6f-4168-bbd1-74d91903d470"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-97f1861b-4225-48a8-82a7-83298e",
+        "label": "HairJoint-97f1861b-4225-48a8-82a7-83298e",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-97f1861b-4225-48a8-82a7-83298efe6d1d",
+          "HairJoint-590316aa-6660-4d9e-a098-ec9a12516c6a",
+          "HairJoint-ac2f64d6-e7c6-4628-9d48-7471317069c7"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-a9ff6aaa-bb4d-492a-9e81-3c1ebc",
+        "label": "HairJoint-a9ff6aaa-bb4d-492a-9e81-3c1ebc",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-a9ff6aaa-bb4d-492a-9e81-3c1ebc305fca",
+          "HairJoint-cf45c901-867c-415d-97d6-f56902baa811",
+          "HairJoint-c771785e-d4a4-4135-9ea6-863e36f4444a",
+          "HairJoint-d0575fc7-ba60-45be-86f0-b7b4b96ad2c0"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-b2ad7ba8-6449-4705-8265-acf10f",
+        "label": "HairJoint-b2ad7ba8-6449-4705-8265-acf10f",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-b2ad7ba8-6449-4705-8265-acf10ff1e0b6",
+          "HairJoint-9afbe9a6-9679-4e3e-93eb-7fbac488fb0b",
+          "HairJoint-917884bc-08c5-497a-9810-394d8cc0c586",
+          "HairJoint-c69a169d-3e0c-4dd7-94a4-e1d205a8bfd1"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-bbbbeaec-2e88-4187-a45f-82397e",
+        "label": "HairJoint-bbbbeaec-2e88-4187-a45f-82397e",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-bbbbeaec-2e88-4187-a45f-82397e478b9b",
+          "HairJoint-bdfa16d5-3726-41da-8424-acdf58cc4fb3"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-c2c155fc-f638-43ac-bd5d-c8bcfc",
+        "label": "HairJoint-c2c155fc-f638-43ac-bd5d-c8bcfc",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-c2c155fc-f638-43ac-bd5d-c8bcfcdb5bfe",
+          "HairJoint-cd29f972-776f-4841-9dda-98c980b83692",
+          "HairJoint-bcd4d0d2-5d6c-439a-8ad4-69ccf94473b7",
+          "HairJoint-45e1142c-25f8-47f7-b70e-0b96fdb587eb"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-e1cb9281-c290-4f72-8e0f-833f3b",
+        "label": "HairJoint-e1cb9281-c290-4f72-8e0f-833f3b",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-e1cb9281-c290-4f72-8e0f-833f3b3a9b5c",
+          "HairJoint-2e967519-8070-4a03-8818-5a50fe8746a1",
+          "HairJoint-874ec9f8-4eb7-4589-91aa-ee4f1c846494",
+          "HairJoint-7772c92a-cfde-4038-bbe6-42a1ce075296"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-e4b0b4c5-3f6a-478d-adca-d4d03d",
+        "label": "HairJoint-e4b0b4c5-3f6a-478d-adca-d4d03d",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-e4b0b4c5-3f6a-478d-adca-d4d03d2deecc",
+          "HairJoint-ff1da007-aff2-487a-a076-ab49f4cbe13f",
+          "HairJoint-a971fbe9-7c02-4476-a0ec-7680aa4d0a33",
+          "HairJoint-0cd87787-567b-48bd-bbb9-5ec87af5ca0c"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-f42abeae-8c90-4c62-acb0-f421b",
+        "label": "HairJoint-f42abeae-8c90-4c62-acb0-f421b9",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-f42abeae-8c90-4c62-acb0-f421b9ff20ae",
+          "HairJoint-b4db1b17-d9d2-402f-bbdf-50e89165cdb8"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "hair:hairjoint-f5673e45-468b-4385-9e7f-884dd",
+        "label": "HairJoint-f5673e45-468b-4385-9e7f-884dd4",
+        "class": "hair",
+        "material": "HAIR",
+        "bones": [
+          "HairJoint-f5673e45-468b-4385-9e7f-884dd40a42d9",
+          "HairJoint-d487b367-682b-4f3a-8db7-a0d018f244ab",
+          "HairJoint-da4dea69-48ae-454c-ba2e-bc7dfe9644ee",
+          "HairJoint-580089ab-1666-4f2b-bf07-6e1ccc3fbf97"
+        ],
+        "anchor": "J_Bip_C_Head",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "skirt:j_sec_skirtback",
+        "label": "J_Sec_SkirtBack",
+        "class": "skirt",
+        "material": "LIGHT_FABRIC",
+        "bones": [
+          "J_Sec_L_SkirtBack1",
+          "J_Sec_L_SkirtBack2"
+        ],
+        "anchor": "J_Bip_L_UpperLeg",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "skirt:j_sec_skirtback#2",
+        "label": "J_Sec_SkirtBack",
+        "class": "skirt",
+        "material": "LIGHT_FABRIC",
+        "bones": [
+          "J_Sec_R_SkirtBack1",
+          "J_Sec_R_SkirtBack2"
+        ],
+        "anchor": "J_Bip_R_UpperLeg",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "skirt:j_sec_skirtfront",
+        "label": "J_Sec_SkirtFront",
+        "class": "skirt",
+        "material": "LIGHT_FABRIC",
+        "bones": [
+          "J_Sec_L_SkirtFront1",
+          "J_Sec_L_SkirtFront2"
+        ],
+        "anchor": "J_Bip_L_UpperLeg",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "skirt:j_sec_skirtfront#2",
+        "label": "J_Sec_SkirtFront",
+        "class": "skirt",
+        "material": "LIGHT_FABRIC",
+        "bones": [
+          "J_Sec_R_SkirtFront1",
+          "J_Sec_R_SkirtFront2"
+        ],
+        "anchor": "J_Bip_R_UpperLeg",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "skirt:j_sec_skirtside",
+        "label": "J_Sec_SkirtSide",
+        "class": "skirt",
+        "material": "LIGHT_FABRIC",
+        "bones": [
+          "J_Sec_L_SkirtSide1",
+          "J_Sec_R_SkirtSide1",
+          "J_Sec_L_SkirtSide2",
+          "J_Sec_R_SkirtSide2"
+        ],
+        "anchor": "J_Bip_C_Hips",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "sleeve:j_sec_lowersleeve",
+        "label": "J_Sec_LowerSleeve",
+        "class": "sleeve",
+        "material": "MEDIUM_FABRIC",
+        "bones": [
+          "J_Sec_L_LowerSleeve"
+        ],
+        "anchor": "J_Bip_L_LowerArm",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "sleeve:j_sec_lowersleeve#2",
+        "label": "J_Sec_LowerSleeve",
+        "class": "sleeve",
+        "material": "MEDIUM_FABRIC",
+        "bones": [
+          "J_Sec_R_LowerSleeve"
+        ],
+        "anchor": "J_Bip_R_LowerArm",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "sleeve:j_sec_tipsleeve",
+        "label": "J_Sec_TipSleeve",
+        "class": "sleeve",
+        "material": "MEDIUM_FABRIC",
+        "bones": [
+          "J_Sec_L_TipSleeve"
+        ],
+        "anchor": "J_Bip_L_Hand",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      },
+      {
+        "id": "sleeve:j_sec_tipsleeve#2",
+        "label": "J_Sec_TipSleeve",
+        "class": "sleeve",
+        "material": "MEDIUM_FABRIC",
+        "bones": [
+          "J_Sec_R_TipSleeve"
+        ],
+        "anchor": "J_Bip_R_Hand",
+        "classifiedBy": "name",
+        "source": "generated",
+        "enabled": true
+      }
+    ],
+    "colliders": [
+      {
+        "bone": "J_Bip_C_Head",
+        "shape": "sphere",
+        "radius": 1.03374686896801,
+        "height": 0,
+        "offset": [
+          0,
+          0.7951898992061616,
+          0
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "group": 0,
+        "mask": 65535,
+        "source": "generated"
+      },
+      {
+        "bone": "J_Bip_C_Spine",
+        "shape": "capsule",
+        "radius": 1.4313418185710907,
+        "height": 4.289136208826084,
+        "offset": [
+          -8.149072527885437e-9,
+          2.135286331176758,
+          -0.19931040704250336
+        ],
+        "axis": [
+          -3.799866514435455e-9,
+          0.9956719615398624,
+          -0.09293731760365506
+        ],
+        "group": 0,
+        "mask": 65535,
+        "source": "generated"
+      },
+      {
+        "bone": "J_Bip_L_UpperLeg",
+        "shape": "capsule",
+        "radius": 0.9542278790473938,
+        "height": 4.47393332584068,
+        "offset": [
+          -0.1278332769870758,
+          -2.2328684329986572,
+          -0.04446420166641474
+        ],
+        "axis": [
+          -0.05714581227607147,
+          -0.9981679521695094,
+          -0.019877006842992963
+        ],
+        "group": 0,
+        "mask": 65535,
+        "source": "generated"
+      },
+      {
+        "bone": "J_Bip_L_LowerLeg",
+        "shape": "capsule",
+        "radius": 0.7156709092855453,
+        "height": 5.171862733124155,
+        "offset": [
+          -0.06457918882369995,
+          -2.58148592710495,
+          -0.13711662590503693
+        ],
+        "axis": [
+          -0.024973280288392245,
+          -0.998280913594765,
+          -0.05302407777640657
+        ],
+        "group": 0,
+        "mask": 65535,
+        "source": "generated"
+      },
+      {
+        "bone": "J_Bip_L_UpperArm",
+        "shape": "capsule",
+        "radius": 0.5566329294443131,
+        "height": 2.6310188162597137,
+        "offset": [
+          1.3140395283699036,
+          -0.06118488311767578,
+          0.011024102568626404
+        ],
+        "axis": [
+          0.9988826535554445,
+          -0.0465104109020831,
+          0.008380101655295947
+        ],
+        "group": 0,
+        "mask": 65535,
+        "source": "generated"
+      },
+      {
+        "bone": "J_Bip_L_LowerArm",
+        "shape": "capsule",
+        "radius": 0.4771139395236969,
+        "height": 2.571611762291844,
+        "offset": [
+          1.2814444303512573,
+          -0.0027933120727539062,
+          0.10577869974076748
+        ],
+        "axis": [
+          0.9966080021419891,
+          -0.0021724212913573552,
+          0.08226646128457316
+        ],
+        "group": 0,
+        "mask": 65535,
+        "source": "generated"
+      },
+      {
+        "bone": "J_Bip_R_UpperLeg",
+        "shape": "capsule",
+        "radius": 0.9542278790473938,
+        "height": 4.473930268331975,
+        "offset": [
+          0.12783604860305786,
+          -2.2328667640686035,
+          -0.044463131576776505
+        ],
+        "axis": [
+          0.057147090337069224,
+          -0.9981678882541405,
+          -0.01987654206034543
+        ],
+        "group": 0,
+        "mask": 65535,
+        "source": "generated"
+      },
+      {
+        "bone": "J_Bip_R_LowerLeg",
+        "shape": "capsule",
+        "radius": 0.7156709092855453,
+        "height": 5.171865224605072,
+        "offset": [
+          0.06458362936973572,
+          -2.581486999988556,
+          -0.13711782917380333
+        ],
+        "axis": [
+          0.024974985451082548,
+          -0.998280847577841,
+          -0.05302451754599764
+        ],
+        "group": 0,
+        "mask": 65535,
+        "source": "generated"
+      },
+      {
+        "bone": "J_Bip_R_UpperArm",
+        "shape": "capsule",
+        "radius": 0.5566329294443131,
+        "height": 2.631056333869254,
+        "offset": [
+          -1.3140583634376526,
+          -0.061183929443359375,
+          0.011022806167602539
+        ],
+        "axis": [
+          -0.9988827274596489,
+          -0.046509022749339435,
+          0.008378996698555904
+        ],
+        "group": 0,
+        "mask": 65535,
+        "source": "generated"
+      },
+      {
+        "bone": "J_Bip_R_LowerArm",
+        "shape": "capsule",
+        "radius": 0.4771139395236969,
+        "height": 2.571599864316468,
+        "offset": [
+          -1.2814388275146484,
+          -0.0027894973754882812,
+          0.10577436164021492
+        ],
+        "axis": [
+          -0.9966082556589768,
+          -0.0021694645533275685,
+          0.0822634680518851
+        ],
+        "group": 0,
+        "mask": 65535,
+        "source": "generated"
+      }
+    ],
+    "nodeGroups": {
+      "J_Sec_L_SkirtSide1": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_L_SkirtSide2": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_R_SkirtSide1": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_R_SkirtSide2": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_L_SkirtBack1": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_L_SkirtBack2": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_L_SkirtFront1": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_L_SkirtFront2": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_R_SkirtBack1": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_R_SkirtBack2": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_R_SkirtFront1": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_R_SkirtFront2": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-245c78de-5156-428a-a204-d0d365e05ba6": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-a29644ee-c783-4f9e-9709-69cbf5371270": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-cc989918-f51f-4688-a895-31d82ba3fb7c": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-4e1fbe13-d23e-44fc-bd71-a8b900607724": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-228d3cb8-acdc-423e-ba0b-348633783c8d": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-100bed44-0071-437c-be36-abdb58278ef4": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-b245d2ac-f22a-43f2-81b5-4331190030f9": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-222813cf-ea26-4f48-a337-9211c9ecb861": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-92f42ad7-3cfb-4a57-92ce-fb7949e9fd63": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-a210d3c5-0b6f-4168-bbd1-74d91903d470": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-bbbbeaec-2e88-4187-a45f-82397e478b9b": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-bdfa16d5-3726-41da-8424-acdf58cc4fb3": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-97f1861b-4225-48a8-82a7-83298efe6d1d": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-590316aa-6660-4d9e-a098-ec9a12516c6a": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-ac2f64d6-e7c6-4628-9d48-7471317069c7": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-624404ef-6900-4636-a7e8-8f21a085e1a1": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-451c1c8e-679d-4e14-a7c3-af0233d6b161": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-6321c55f-f5c2-4e8b-b556-774a1f8d2bd9": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-f42abeae-8c90-4c62-acb0-f421b9ff20ae": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-b4db1b17-d9d2-402f-bbdf-50e89165cdb8": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-4308202c-fb5a-4cd4-b888-88df8484cbfd": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-d0c48a80-3564-4ac3-b0d9-1140cfd89194": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-f5673e45-468b-4385-9e7f-884dd40a42d9": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-d487b367-682b-4f3a-8db7-a0d018f244ab": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-da4dea69-48ae-454c-ba2e-bc7dfe9644ee": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-580089ab-1666-4f2b-bf07-6e1ccc3fbf97": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-b2ad7ba8-6449-4705-8265-acf10ff1e0b6": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-9afbe9a6-9679-4e3e-93eb-7fbac488fb0b": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-917884bc-08c5-497a-9810-394d8cc0c586": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-c69a169d-3e0c-4dd7-94a4-e1d205a8bfd1": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-84128ad6-f9ff-4606-a254-0ae6a42fa328": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-ce79bc1a-a9ea-4c1a-a6f9-423e81deedf3": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-d32f57a3-131b-424d-a952-d620b99f4c2e": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-a908a04d-03a7-40ec-87df-0f2ca63ec001": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-e4b0b4c5-3f6a-478d-adca-d4d03d2deecc": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-ff1da007-aff2-487a-a076-ab49f4cbe13f": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-a971fbe9-7c02-4476-a0ec-7680aa4d0a33": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-0cd87787-567b-48bd-bbb9-5ec87af5ca0c": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-c2c155fc-f638-43ac-bd5d-c8bcfcdb5bfe": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-cd29f972-776f-4841-9dda-98c980b83692": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-bcd4d0d2-5d6c-439a-8ad4-69ccf94473b7": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-45e1142c-25f8-47f7-b70e-0b96fdb587eb": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-a9ff6aaa-bb4d-492a-9e81-3c1ebc305fca": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-cf45c901-867c-415d-97d6-f56902baa811": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-c771785e-d4a4-4135-9ea6-863e36f4444a": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-d0575fc7-ba60-45be-86f0-b7b4b96ad2c0": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-e1cb9281-c290-4f72-8e0f-833f3b3a9b5c": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-2e967519-8070-4a03-8818-5a50fe8746a1": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-874ec9f8-4eb7-4589-91aa-ee4f1c846494": {
+        "group": 15,
+        "mask": 65535
+      },
+      "HairJoint-7772c92a-cfde-4038-bbe6-42a1ce075296": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_L_LowerSleeve": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_R_LowerSleeve": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_L_TipSleeve": {
+        "group": 15,
+        "mask": 65535
+      },
+      "J_Sec_R_TipSleeve": {
+        "group": 15,
+        "mask": 65535
+      }
+    },
+    "notes": [
+      "This model has no physics rigid bodies; secondary chains were generated from bone names.",
+      "No body collision shapes in the model; colliders were generated from the humanoid skeleton."
+    ]
+  },
+  "report": {
+    "generatedAt": "2026-12-16T23:34:07.546Z",
+    "items": [
+      {
+        "feature": "Humanoid body",
+        "status": "supported",
+        "detail": "All 15 core body bones mapped by name."
+      },
+      {
+        "feature": "Body pose editing",
+        "status": "supported",
+        "detail": "159 of 159 bones are user-editable (rotation/translation where the rig allows it)."
+      },
+      {
+        "feature": "Hand IK",
+        "status": "supported",
+        "detail": "Two-bone IK with hinge limits on both sides."
+      },
+      {
+        "feature": "Foot IK",
+        "status": "supported",
+        "detail": "Two-bone IK with hinge limits on both sides."
+      },
+      {
+        "feature": "Head / look-at IK",
+        "status": "supported",
+        "detail": "Look direction is distributed over neck and head with limits."
+      },
+      {
+        "feature": "Individual fingers",
+        "status": "supported",
+        "detail": "All 15 finger joints per hand are individually controllable."
+      },
+      {
+        "feature": "Eye look-at",
+        "status": "supported",
+        "detail": "Eye bones present."
+      },
+      {
+        "feature": "Facial morphs",
+        "status": "supported",
+        "detail": "17 expression slots mapped from 41 morphs."
+      },
+      {
+        "feature": "Lip sync",
+        "status": "supported",
+        "detail": "5/5 vowel mouth shapes found."
+      },
+      {
+        "feature": "Hair physics",
+        "status": "supported",
+        "detail": "15 chain group(s), 50 simulated bones (generated from bone names; no authored rigid bodies)."
+      },
+      {
+        "feature": "Skirt physics",
+        "status": "supported",
+        "detail": "5 chain group(s), 12 simulated bones (generated from bone names; no authored rigid bodies)."
+      },
+      {
+        "feature": "Clothing physics",
+        "status": "supported",
+        "detail": "9 chain group(s), 16 simulated bones (generated from bone names; no authored rigid bodies)."
+      },
+      {
+        "feature": "Ribbons & accessories",
+        "status": "unsupported",
+        "detail": "No ribbon or accessory chains found."
+      },
+      {
+        "feature": "Body collision",
+        "status": "supported",
+        "detail": "10 capsules generated from the skeleton (the model has none)."
+      },
+      {
+        "feature": "Animations",
+        "status": "supported",
+        "detail": "Procedural idle, gaze, gestures and IK-driven poses work through the humanoid mapping. Importing keyframed motion files (VMD/FBX clips) is not implemented."
+      },
+      {
+        "feature": "Textures & materials",
+        "status": "supported",
+        "detail": "16 textures staged (0 converted from TGA to PNG)."
+      }
+    ],
+    "tests": {}
+  },
+  "companion": {
+    "scale": 1,
+    "anchor": "free",
+    "sitOffset": 0
+  },
+  "persona": {},
+  "overrides": {}
+}

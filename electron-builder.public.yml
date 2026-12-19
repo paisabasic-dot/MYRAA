@@ -1,0 +1,58 @@
+# Public installer for sharing MYRAA (npm run dist:public).
+#
+# Vite copies Vita, Avatar Sample B and their licenses to dist/characters.
+# Exclude private models in assets/characters from the public build.
+# API keys and personal data are never packaged by either build: they live in
+# %APPDATA%\MYRAA on each PC (keys DPAPI-encrypted per Windows user), and
+# .env / .myraa-data are not in `files`.
+appId: com.myraa.desktop
+productName: MYRAA
+copyright: Copyright © 2026 MYRAA
+afterPack: electron/afterPack.cjs
+
+directories:
+  output: release-public
+  buildResources: build
+
+asar: false
+
+files:
+  - electron/**/*
+  - native/roamies-hands/target/release/roamies-hands.exe
+  - native/roamies-hands/src/**/*.rs
+  - native/roamies-hands/{Cargo.toml,Cargo.lock,LICENSE,README.md}
+  - dist/**/*
+  - assets/**/*
+  - "!assets/characters/**"
+  - build/icon.png
+  - build/icon.ico
+  - package.json
+  - "!**/.env*"
+
+extraResources:
+  - from: agent_dist/myraa-agent
+    to: agent
+    filter: ["**/*"]
+
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  artifactName: ${productName}-${version}-${arch}.${ext}
+
+nsis:
+  # Both targets reuse the same app archive. Keep the MP4s inside for portable.
+  preCompressedFileExtensions: []
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: MYRAA
+  artifactName: ${productName}-Setup-${version}.${ext}
+
+portable:
+  artifactName: ${productName}-Portable-${version}.${ext}

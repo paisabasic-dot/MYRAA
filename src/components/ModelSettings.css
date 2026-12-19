@@ -1,0 +1,178 @@
+/* The models panel sits inside both the narrow companion and the main settings drawer. */
+.mm-panel {
+  --mm-ink: #f2f1ff;
+  --mm-link: #beb0ff;
+  --mm-soft: #a7acc9;
+  --mm-line: #303250;
+  --mm-fill: #161937;
+  --mm-focus: #a996ff;
+  container-type: inline-size;
+  background: #10132a;
+  border: 1px solid var(--mm-line);
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: left;
+  color: var(--mm-ink);
+  font: 500 13px/1.45 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  color-scheme: dark;
+}
+.mm-panel button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 26px;
+  font-size: 12px;
+  color: var(--mm-link);
+  cursor: pointer;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: color 140ms, background-color 140ms, border-color 140ms;
+}
+.mm-panel button:hover:not(:disabled) { color: white }
+.mm-panel :disabled { opacity: .55; cursor: default }
+.mm-panel :is(button,summary,select,input):focus-visible { outline: 2px solid var(--mm-focus); outline-offset: 2px }
+.mm-panel .mm-tabs {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 9px;
+  padding: 0 4cqi;
+  background: #141733;
+  border-bottom: 1px solid var(--mm-line);
+  overflow-x: auto;
+}
+.mm-tabs button {
+  transition: none;
+  color: #989fbe;
+  padding: 16px 0 13px;
+  font-size: clamp(10px, 3.15cqi, 14px);
+  border-bottom: 2px solid transparent;
+}
+.mm-tabs button[aria-selected=true] { color: #eee9ff; border-color: var(--mm-focus) }
+.mm-panel .mm-tabs button:focus-visible { outline-offset: -3px }
+.mm-page {
+  display: flex;
+  align-items: stretch;
+  flex-direction: column;
+  min-height: 354px;
+  padding: 21px 4cqi 23px;
+  gap: 20px;
+}
+.mm-page > button { align-self: flex-start }
+.mm-line, .mm-links { display: flex; align-items: center; justify-content: space-between; gap: 10px }
+.mm-links { gap: 16px; flex-wrap: wrap }
+.mm-line > * { min-width: 0 }
+.mm-line > button { flex-shrink: 0 }
+.mm-panel strong { font-weight: 700; font-size: 14px }
+.mm-picker label, .mm-panel h3 { font-size: 16px; font-weight: 700; letter-spacing: -.4px }
+.mm-picker + .mm-picker { padding-top: 18px; border-top: 1px dashed var(--mm-line) }
+.mm-help, .mm-confirm p, .mm-panel dialog p {
+  font: 450 12px/1.5 'Inter', system-ui, sans-serif;
+  color: var(--mm-soft);
+}
+.mm-picker > .mm-help { margin-top: 4px }
+.mm-help svg { display: inline-block; vertical-align: middle }
+.mm-select { position: relative; margin-top: 10px }
+.mm-select > svg { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--mm-link); pointer-events: none }
+.mm-panel select, .mm-panel input[type=password] {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  height: 41px;
+  padding: 0 11px;
+  color: white;
+  background-color: var(--mm-fill);
+  border: 1px solid #626197;
+  border-radius: 8px;
+  font: inherit;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mm-panel select { cursor: pointer }
+.mm-panel select:hover { border-color: var(--mm-focus) }
+.mm-select select { appearance: none; padding-right: 34px; font-weight: 700 }
+.mm-panel optgroup { background: #10132a; color: #cec2ff; font-weight: 700 }
+.mm-panel option { background: #191d3d; color: white; font-weight: 500; padding: 6px }
+.mm-panel option:disabled { color: #9196b8 }
+.mm-effort { margin-top: 17px }
+.mm-effort > .mm-line { color: #b1b6d6; text-transform: uppercase; letter-spacing: .1em; font-size: 11px; font-weight: 700 }
+.mm-effort input[type=range] { appearance: none; width: 100%; height: 20px; display: block; cursor: pointer; background: transparent; margin-top: 5px }
+.mm-effort input::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 3px;
+  background: linear-gradient(to right, #869cff, #b89dff var(--fill), #373d60 var(--fill));
+}
+.mm-effort input::-webkit-slider-thumb {
+  appearance: none;
+  height: 13px;
+  width: 13px;
+  border-radius: 3px;
+  margin-top: -4.5px;
+  background: #c4afff;
+  box-shadow: 0 0 10px #b390ff66;
+}
+.mm-ticks { position: relative; height: 28px }
+.mm-ticks button { position: absolute; top: 0; transform: translateX(-50%); color: #979ebf; font-size: clamp(10px, 2.85cqi, 13px) }
+.mm-ticks button:first-child { transform: none }
+.mm-ticks button:last-child { transform: translateX(-100%) }
+.mm-ticks button[aria-pressed=true] { color: #d1beff }
+.mm-panel .mm-plan { margin-top: 5px; color: #b3bffd }
+.mm-switch { gap: 22px }
+.mm-switch p { margin-top: 3px }
+.mm-switch button[role=switch] {
+  width: 44px;
+  height: 25px;
+  min-height: 25px;
+  border: 1px solid #666e96;
+  border-radius: 18px;
+  background: #222643;
+  justify-content: flex-start;
+  padding: 4px;
+}
+.mm-switch button span { display: block; border-radius: 50%; width: 15px; height: 15px; background: #a7afcc; transition: transform 160ms }
+.mm-switch button[aria-checked=true] { background: #7055dc; border-color: #b8a8ff }
+.mm-switch button[aria-checked=true] span { background: white; transform: translateX(19px) }
+.mm-roles { border-top: 1px solid var(--mm-line) }
+.mm-roles summary {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  cursor: pointer;
+  padding: 13px 0;
+}
+.mm-roles summary::-webkit-details-marker { display: none }
+.mm-roles summary svg { color: var(--mm-link); flex-shrink: 0 }
+.mm-roles details[open] summary svg { transform: rotate(90deg) }
+.mm-roles summary span { color: #b6bce2; font-size: 12px; margin-left: auto; padding-left: 10px }
+.mm-ellipsis { overflow: hidden; white-space: nowrap; text-overflow: ellipsis }
+.mm-roles details { border-bottom: 1px solid var(--mm-line) }
+.mm-roles details[open] { padding-bottom: 12px }
+.mm-roles details > button { margin-top: 8px }
+.mm-roles label { font-size: 13px }
+.mm-account { display: grid; grid-template-columns: minmax(0,1fr); gap: 10px; padding-bottom: 18px; border-bottom: 1px dashed #383d60 }
+.mm-account > .mm-line:first-child { flex-wrap: wrap }
+.mm-led { display: inline-block; margin-left: 9px; width: 8px; height: 8px; border-radius: 2px; background: #8ab8ff; box-shadow: 0 0 8px #649bffa6; vertical-align: 1px }
+.mm-panel button.mm-login { background: white; color: #0c0d17; font: 600 12px/1.2 'Inter', system-ui, sans-serif; min-height: 34px; border-radius: 22px; padding: 0 14px }
+.mm-panel button.mm-login:hover:not(:disabled) { background: #e7e5f1; color: #121326 }
+.mm-panel button.mm-primary { padding: 7px 14px; color: white; background: #6c4dd3; border-radius: 7px }
+.mm-account .mm-links button, .mm-account .mm-line button { font-size: 12px }
+.mm-key-status, .mm-good { color: #9ec9ff; font-size: 12px }
+.mm-error { color: #ffc2ad; font-size: 12px }
+.mm-confirm { background: var(--mm-fill); padding: 12px; border-radius: 10px }
+.mm-confirm .mm-links { justify-content: start; margin-top: 6px }
+.mm-panel dialog { max-width: min(360px,90vw); margin: auto; padding: 20px; border: 1px solid #4b497d; border-radius: 16px; color: white; background: #161937 }
+.mm-panel dialog::backdrop { background: #07081ebb }
+.mm-panel dialog p { margin: 15px 0; font-size: 13px }
+.mm-footer { padding: 10px 4cqi; border-top: 1px solid var(--mm-line); color: var(--mm-soft); font-size: 11px; background: #141733 }
+@container (max-width: 387px) {
+  .mm-tabs { gap: 6px }
+  .mm-account .mm-links { gap: 8px }
+  .mm-panel button.mm-login { padding-inline: 10px }
+  .mm-account .mm-line .mm-links button, .mm-footer button { font-size: 11px }
+}
+@container (max-width: 338px) {
+  .mm-panel .mm-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 8px }
+  .mm-tabs button { padding-block: 8px; font-size: 11px }
+  .mm-links { width: 100%; justify-content: flex-start }
+}
